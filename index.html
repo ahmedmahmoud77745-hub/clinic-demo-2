@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيادة بريق التخصصية | احجز موعدك الآن</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
+    body { background: #f4f7f9; color: #1e293b; line-height: 1.6; }
+
+    .demo-bar {
+      background: #0f172a; color: #f8fafc;
+      text-align: center; padding: 8px 12px;
+      font-size: 13px; font-weight: 600;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; padding: 0 18px; }
+
+    .hero {
+      background: linear-gradient(145deg, #1d4ed8 0%, #0ea5e9 100%);
+      color: #ffffff;
+      padding: 46px 18px 40px;
+      text-align: center;
+      border-bottom-left-radius: 28px;
+      border-bottom-right-radius: 28px;
+    }
+    .hero .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 4px 14px; border-radius: 99px;
+      font-size: 13px; margin-bottom: 12px;
+    }
+    .hero h1 { font-size: 27px; font-weight: 800; line-height: 1.35; margin-bottom: 12px; }
+    .hero p { font-size: 15px; color: #e0f2fe; margin-bottom: 24px; }
+
+    .btn-wa {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: #25D366; color: #fff; text-decoration: none;
+      font-weight: 700; font-size: 16px; padding: 14px 28px;
+      border-radius: 12px; width: 100%; max-width: 340px;
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+    }
+
+    section { padding: 34px 0; }
+    .title { text-align: center; font-size: 22px; font-weight: 800; margin-bottom: 20px; color: #0f172a; }
+
+    .card-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .card {
+      background: #ffffff; border-radius: 16px; padding: 18px;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+    .card h3 { font-size: 17px; font-weight: 800; color: #1d4ed8; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: #475569; margin-bottom: 10px; }
+    .price { font-size: 18px; font-weight: 800; color: #0f172a; }
+
+    .steps { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .step {
+      background: #ffffff; padding: 14px 16px; border-radius: 12px;
+      display: flex; align-items: center; gap: 12px;
+      border-right: 4px solid #0ea5e9;
+    }
+    .step-num {
+      background: #e0f2fe; color: #0369a1; font-weight: 800;
+      width: 32px; height: 32px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+
+    .cta-box {
+      background: #0f172a; color: #ffffff; text-align: center;
+      padding: 32px 20px; border-radius: 20px; margin-bottom: 36px;
+    }
+    .cta-box h2 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+    .cta-box p { font-size: 14px; color: #cbd5e1; margin-bottom: 20px; }
+    .meta { font-size: 13px; color: #94a3b8; margin-top: 14px; }
+
+    @media (min-width: 600px) {
+      .card-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="demo-bar">نموذج تجريبي — قابل للتعديل باسم وألوان وعروض عيادتك</div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="tag">✨ عروض الحجز الأونلاين</span>
+      <h1>احجز كشفك في دقيقتين بأحدث الأجهزة وبدون انتظار طويل</h1>
+      <p>فريق أطباء متخصصين لراحتك وأمانك، اختر العرض المناسب وتواصل معنا مباشرة لتأكيد موعدك.</p>
+      <a class="btn-wa" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9" target="_blank">
+        💬 احجز موعدك عبر واتساب
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <h2 class="title">أهم الخدمات والعروض</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>كشف واستشارة شاملة</h3>
+          <p>تقييم دقيق للحالة مع خطة علاج واضحة من أول زيارة.</p>
+          <div class="price">300 جنيه</div>
+        </div>
+        <div class="card">
+          <h3>باقة العناية المتكاملة</h3>
+          <p>جلسة علاجية متخصصة بأحدث الأجهزة المعقمة بالكامل.</p>
+          <div class="price">750 جنيه</div>
+        </div>
+        <div class="card">
+          <h3>متابعة وتشخيص دقيق</h3>
+          <p>فحص كامل وتحديد أنسب خطوة لك بدون أي تكاليف إضافية.</p>
+          <div class="price">450 جنيه</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="title">خطوات الحجز السريعة</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>دوس على زرار الواتساب في الصفحة.</div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>ابعتلنا اسمك واليوم المناسب ليك.</div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>السكرتارية هترسل لك تأكيد الموعد والعنوان فوراً.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-box">
+      <h2>مستنيينك في العيادة</h2>
+      <p>اضغط على الزرار وهنرد عليك فوراً بأقرب ميعاد متاح.</p>
+      <a class="btn-wa" href="https://wa.me/201000000000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9" target="_blank">
+        💬 احجز الآن على واتساب
+      </a>
+      <div class="meta">📍 العنوان: (يُكتب عنوان العيادة) • 🕒 المواعيد: يومياً من 1 ظهراً لـ 10 مساءً</div>
+    </div>
+
+  </main>
+
+</body>
+</html>
